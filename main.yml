@@ -1,0 +1,6 @@
+---
+- name: My NGinx Playbook
+  hosts: all
+  become: yes
+  roles:
+    - nginx
